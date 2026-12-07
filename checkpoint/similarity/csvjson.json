@@ -1,9 +1,18 @@
 [
+
   {
     "oid": 160095955,
     "title": "SIGNLY: A MOBILE LEARNING APPLICATION FOR FILIPINO SIGN LANGUAGE WITH REAL-TIME GESTURE RECOGNITION FOR DEAF LEARNERS",
     "authors": "Francis Reune V. Avila; Kharl Christian D. Dirain; Leslie An D. Formalejo",
     "unit": "College of Industrial Technology",
     "similarity": 9
+  },
+  {
+    "oid": XXX,
+    "title": "START-UP YUYAN: A WEB-BASED START-UP INCUBATION MANAGEMENT SYSTEM FOR THE SOUTHERN LUZON STATE UNIVERSITY TECHNOLOGY BUSINESS INCUBATOR",
+    "authors": "Laurence Aron A. Parungao; Naomi Kate E. Tan",
+    "unit": "College of Industrial Technology",
+    "similarity": 9
   }
+   
 ]
