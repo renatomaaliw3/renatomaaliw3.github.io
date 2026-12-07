@@ -8,11 +8,18 @@
     "similarity": 9
   },
   {
-    "oid": XXX,
+    "oid": 123456789,
     "title": "START-UP YUYAN: A WEB-BASED START-UP INCUBATION MANAGEMENT SYSTEM FOR THE SOUTHERN LUZON STATE UNIVERSITY TECHNOLOGY BUSINESS INCUBATOR",
     "authors": "Laurence Aron A. Parungao; Naomi Kate E. Tan",
     "unit": "College of Industrial Technology",
     "similarity": 9
+  },
+  {
+    "oid": 159958291,
+    "title": "PORTAKIT: AN INTEGRATED PORTABLE LEARNING KIT USING ARDUINO AND RASPBERRYPI WITH A LABORATORY MANUAL",
+    "authors": "John Louie F. Cadapan; Gellan A. Camaligan; Jeequel R. Royo",
+    "unit": "College of Industrial Technology",
+    "similarity": 8
   }
    
 ]
